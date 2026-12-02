@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def validate_profile(record):
     if set(record) != {"display_name"}:
         raise ValueError("unexpected fields")
